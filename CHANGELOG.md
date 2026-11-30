@@ -6,6 +6,27 @@ and Programs), newest first. Awards flagged **[DATA]** matched the
 data-acquisition classifier -- see README for what that does and does
 not mean.
 
+## 2026-11-30
+
+Fiscal year FY2026: 238 → 238 awards.
+
+**0 added, 0 removed, 1 modified.**
+
+### Modified (1)
+
+- SENSIS INC. — DIGITAL MEDIA AND MARKETING SUPPORT.
+  - `award_amount`: $2,524,487 → $1,545,046
+
+## 2026-11-30
+
+Fiscal year FY2027: 25 → 26 awards.
+
+**1 added, 0 removed, 0 modified.**
+
+### Other awards added (1)
+
+- SENSIS INC. — DIGITAL MEDIA AND MARKETING SUPPORT. ($1,545,046)
+
 ## 2026-11-23
 
 Fiscal year FY2026: 221 → 238 awards.

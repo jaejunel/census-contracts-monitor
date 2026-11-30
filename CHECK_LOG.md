@@ -33,3 +33,5 @@ Every run of the monitor, whether or not awards changed.
 - 2026-11-16 FY2026: diffed (5 added, 0 removed, 2 modified)
 - 2026-11-23 FY2027: diffed (9 added, 0 removed, 13 modified)
 - 2026-11-23 FY2026: diffed (17 added, 0 removed, 165 modified)
+- 2026-11-30 FY2027: diffed (1 added, 0 removed, 0 modified)
+- 2026-11-30 FY2026: diffed (0 added, 0 removed, 1 modified)
