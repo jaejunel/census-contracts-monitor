@@ -1,0 +1,847 @@
+{
+ "award_count": 33,
+ "awards": [
+  {
+   "Award Amount": 104028980.33,
+   "Award ID": "1333LB21F00000320",
+   "Awarding Agency": "Department of Commerce",
+   "Awarding Sub Agency": "U.S. Census Bureau",
+   "Contract Award Type": "DELIVERY ORDER",
+   "Description": "ENTERPRISE CYBERSECURITY SUPPORT SERVICES",
+   "End Date": "2027-03-27",
+   "Last Modified Date": "2026-10-22 11:40:10",
+   "NAICS": {
+    "code": "541519",
+    "description": "OTHER COMPUTER RELATED SERVICES"
+   },
+   "PSC": {
+    "code": "DD01",
+    "description": "IT AND TELECOM - SERVICE DELIVERY SUPPORT SERVICES: ITSM, OPERATIONS CENTER, PROJECT/PM (LABOR)"
+   },
+   "Recipient Name": "IRON VINE SECURITY LLC",
+   "Start Date": "2021-09-28",
+   "Total Outlays": 69498288.18,
+   "agency_slug": "department-of-commerce",
+   "awarding_agency_id": 183,
+   "generated_internal_id": "CONT_AWD_1333LB21F00000320_1323_47QTCA19D00HF_4732",
+   "internal_id": 109669951
+  },
+  {
+   "Award Amount": 44591477.37,
+   "Award ID": "1333LB19F00000520",
+   "Awarding Agency": "Department of Commerce",
+   "Awarding Sub Agency": "U.S. Census Bureau",
+   "Contract Award Type": "DELIVERY ORDER",
+   "Description": "ENTERPRISE REPORTING SUPPORT SERVICES - UTS",
+   "End Date": "2025-10-14",
+   "Last Modified Date": "2026-11-06 07:02:59",
+   "NAICS": {
+    "code": "541511",
+    "description": "CUSTOM COMPUTER PROGRAMMING SERVICES"
+   },
+   "PSC": {
+    "code": "R799",
+    "description": "SUPPORT- MANAGEMENT: OTHER"
+   },
+   "Recipient Name": "ALETHIX, LLC",
+   "Start Date": "2019-09-06",
+   "Total Outlays": 10949416.78,
+   "agency_slug": "department-of-commerce",
+   "awarding_agency_id": 183,
+   "generated_internal_id": "CONT_AWD_1333LB19F00000520_1323_GS35F443CA_4732",
+   "internal_id": 109669399
+  },
+  {
+   "Award Amount": 15519508.0,
+   "Award ID": "13ADEP26F0007",
+   "Awarding Agency": "Department of Commerce",
+   "Awarding Sub Agency": "U.S. Census Bureau",
+   "Contract Award Type": "BPA CALL",
+   "Description": "OCISS CALL ORDER 13 DICE",
+   "End Date": "2027-05-31",
+   "Last Modified Date": "2026-11-05 09:42:35",
+   "NAICS": {
+    "code": "541511",
+    "description": "CUSTOM COMPUTER PROGRAMMING SERVICES"
+   },
+   "PSC": {
+    "code": "R799",
+    "description": "SUPPORT- MANAGEMENT: OTHER"
+   },
+   "Recipient Name": "IGNITEACTION LLC",
+   "Start Date": "2026-06-01",
+   "Total Outlays": 1391624.81,
+   "agency_slug": "department-of-commerce",
+   "awarding_agency_id": 183,
+   "generated_internal_id": "CONT_AWD_13ADEP26F0007_1323_1333LB25A00000002_1323",
+   "internal_id": 109734944
+  },
+  {
+   "Award Amount": 14451232.45,
+   "Award ID": "1333LB24F00000199",
+   "Awarding Agency": "Department of Commerce",
+   "Awarding Sub Agency": "U.S. Census Bureau",
+   "Contract Award Type": "DELIVERY ORDER",
+   "Description": "FFRDC RESEARCH AND METHODOLOGY TECHNICAL SERVICES",
+   "End Date": "2027-09-14",
+   "Last Modified Date": "2026-12-03 13:23:49",
+   "NAICS": {
+    "code": "541990",
+    "description": "ALL OTHER PROFESSIONAL, SCIENTIFIC, AND TECHNICAL SERVICES"
+   },
+   "PSC": {
+    "code": "R799",
+    "description": "SUPPORT- MANAGEMENT: OTHER"
+   },
+   "Recipient Name": "THE MITRE CORPORATION",
+   "Start Date": "2024-09-15",
+   "Total Outlays": 3500626.09,
+   "agency_slug": "department-of-commerce",
+   "awarding_agency_id": 183,
+   "generated_internal_id": "CONT_AWD_1333LB24F00000199_1323_1331L523D13OS0003_1301",
+   "internal_id": 109670326
+  },
+  {
+   "Award Amount": 11749435.6,
+   "Award ID": "13ADRM26F0002",
+   "Awarding Agency": "Department of Commerce",
+   "Awarding Sub Agency": "U.S. Census Bureau",
+   "Contract Award Type": "BPA CALL",
+   "Description": "ONPREM AND CLOUD INFRASTRUCTURE SUPPORT SERVICES CALL ORDER 0006 RESEARCH AND METHODOLOGY DIRECTORATE\\N03/04/2026 - 03/03/2027",
+   "End Date": "2027-03-04",
+   "Last Modified Date": "2026-10-21 16:14:13",
+   "NAICS": {
+    "code": "541511",
+    "description": "CUSTOM COMPUTER PROGRAMMING SERVICES"
+   },
+   "PSC": {
+    "code": "R799",
+    "description": "SUPPORT- MANAGEMENT: OTHER"
+   },
+   "Recipient Name": "IGNITEACTION LLC",
+   "Start Date": "2026-03-05",
+   "Total Outlays": 3372882.29,
+   "agency_slug": "department-of-commerce",
+   "awarding_agency_id": 183,
+   "generated_internal_id": "CONT_AWD_13ADRM26F0002_1323_1333LB25A00000002_1323",
+   "internal_id": 109735026
+  },
+  {
+   "Award Amount": 10188978.62,
+   "Award ID": "1331L521F13230059",
+   "Awarding Agency": "Department of Commerce",
+   "Awarding Sub Agency": "Office of the Secretary",
+   "Contract Award Type": "DELIVERY ORDER",
+   "Description": "VPN SERVICES",
+   "End Date": "2027-05-31",
+   "Last Modified Date": "2026-11-18 10:21:46",
+   "NAICS": {
+    "code": "517110",
+    "description": "WIRED TELECOMMUNICATIONS CARRIERS"
+   },
+   "PSC": {
+    "code": "DG11",
+    "description": "IT and Telecom - Network: Satellite Communications and Telecom Access Services"
+   },
+   "Recipient Name": "VERIZON BUSINESS NETWORK SERVICES LLC",
+   "Start Date": "2021-02-18",
+   "Total Outlays": 9079344.94,
+   "agency_slug": "department-of-commerce",
+   "awarding_agency_id": 183,
+   "generated_internal_id": "CONT_AWD_1331L521F13230059_1301_GS00Q17NSD3009_4732",
+   "internal_id": 109654634
+  },
+  {
+   "Award Amount": 9505892.62,
+   "Award ID": "1333LB23F00000001",
+   "Awarding Agency": "Department of Commerce",
+   "Awarding Sub Agency": "U.S. Census Bureau",
+   "Contract Award Type": "DELIVERY ORDER",
+   "Description": "SYSTEMS INTEGRATION DITD",
+   "End Date": "2025-10-26",
+   "Last Modified Date": "2026-12-02 07:20:25",
+   "NAICS": {
+    "code": "541511",
+    "description": "CUSTOM COMPUTER PROGRAMMING SERVICES"
+   },
+   "PSC": {
+    "code": "R799",
+    "description": "SUPPORT- MANAGEMENT: OTHER"
+   },
+   "Recipient Name": "VETSYS, LLC",
+   "Start Date": "2022-10-27",
+   "Total Outlays": 521303.8,
+   "agency_slug": "department-of-commerce",
+   "awarding_agency_id": 183,
+   "generated_internal_id": "CONT_AWD_1333LB23F00000001_1323_47QTCA21D007J_4732",
+   "internal_id": 109670119
+  },
+  {
+   "Award Amount": 5780102.13,
+   "Award ID": "1333LB22F00000130",
+   "Awarding Agency": "Department of Commerce",
+   "Awarding Sub Agency": "U.S. Census Bureau",
+   "Contract Award Type": "DELIVERY ORDER",
+   "Description": "CES COLLABORATION PROJECT",
+   "End Date": "2026-01-30",
+   "Last Modified Date": "2026-10-22 16:46:21",
+   "NAICS": {
+    "code": "541611",
+    "description": "ADMINISTRATIVE MANAGEMENT AND GENERAL MANAGEMENT CONSULTING SERVICES"
+   },
+   "PSC": {
+    "code": "R799",
+    "description": "SUPPORT- MANAGEMENT: OTHER"
+   },
+   "Recipient Name": "NEW LIGHT TECHNOLOGIES INC",
+   "Start Date": "2022-07-01",
+   "Total Outlays": 986126.65,
+   "agency_slug": "department-of-commerce",
+   "awarding_agency_id": 183,
+   "generated_internal_id": "CONT_AWD_1333LB22F00000130_1323_47QRAA20D001E_4732",
+   "internal_id": 109670036
+  },
+  {
+   "Award Amount": 5712502.3,
+   "Award ID": "1331L524F13230092",
+   "Awarding Agency": "Department of Commerce",
+   "Awarding Sub Agency": "Office of the Secretary",
+   "Contract Award Type": "BPA CALL",
+   "Description": "CELLULAR SERVICE",
+   "End Date": "2027-11-30",
+   "Last Modified Date": "2026-11-30 23:36:30",
+   "NAICS": {
+    "code": "517312",
+    "description": "WIRELESS TELECOMMUNICATIONS CARRIERS (EXCEPT SATELLITE)"
+   },
+   "PSC": {
+    "code": "7E21",
+    "description": "IT AND TELECOM - MOBILE DEVICE PRODUCTS (HARDWARE AND PERPETUAL LICENSE SOFTWARE)"
+   },
+   "Recipient Name": "CELLCO PARTNERSHIP",
+   "Start Date": "2024-05-01",
+   "Total Outlays": 4689687.4,
+   "agency_slug": "department-of-commerce",
+   "awarding_agency_id": 183,
+   "generated_internal_id": "CONT_AWD_1331L524F13230092_1301_1331L523A13ES0021_1301",
+   "internal_id": 109660508
+  },
+  {
+   "Award Amount": 5686003.76,
+   "Award ID": "1333LB23F00000141",
+   "Awarding Agency": "Department of Commerce",
+   "Awarding Sub Agency": "U.S. Census Bureau",
+   "Contract Award Type": "DELIVERY ORDER",
+   "Description": "PROFESSIONAL IT SERVICES FOR ESRI SOFTWARE",
+   "End Date": "2026-06-30",
+   "Last Modified Date": "2026-11-06 15:38:18",
+   "NAICS": {
+    "code": "511210",
+    "description": "SOFTWARE PUBLISHERS"
+   },
+   "PSC": {
+    "code": "R408",
+    "description": "SUPPORT- PROFESSIONAL: PROGRAM MANAGEMENT/SUPPORT"
+   },
+   "Recipient Name": "ENVIRONMENTAL SYSTEMS RESEARCH INSTITUTE, INC.",
+   "Start Date": "2023-07-01",
+   "Total Outlays": 27131.58,
+   "agency_slug": "department-of-commerce",
+   "awarding_agency_id": 183,
+   "generated_internal_id": "CONT_AWD_1333LB23F00000141_1323_GS35F253CA_4732",
+   "internal_id": 109670172
+  },
+  {
+   "Award Amount": 5014148.0,
+   "Award ID": "13ADFL25C00000005",
+   "Awarding Agency": "Department of Commerce",
+   "Awarding Sub Agency": "U.S. Census Bureau",
+   "Contract Award Type": "DEFINITIVE CONTRACT",
+   "Description": "DEC AUTOMATED TRAINING SUPPORT",
+   "End Date": "2027-01-26",
+   "Last Modified Date": "2026-11-02 11:58:18",
+   "NAICS": {
+    "code": "541611",
+    "description": "ADMINISTRATIVE MANAGEMENT AND GENERAL MANAGEMENT CONSULTING SERVICES"
+   },
+   "PSC": {
+    "code": "R431",
+    "description": "SUPPORT- PROFESSIONAL: HUMAN RESOURCES"
+   },
+   "Recipient Name": "I TECH AG LLC",
+   "Start Date": "2025-01-27",
+   "Total Outlays": 2154166.61,
+   "agency_slug": "department-of-commerce",
+   "awarding_agency_id": 183,
+   "generated_internal_id": "CONT_AWD_13ADFL25C00000005_1323_-NONE-_-NONE-",
+   "internal_id": 109734955
+  },
+  {
+   "Award Amount": 4951809.0,
+   "Award ID": "13ADDC26F0002",
+   "Awarding Agency": "Department of Commerce",
+   "Awarding Sub Agency": "U.S. Census Bureau",
+   "Contract Award Type": "DELIVERY ORDER",
+   "Description": "FFRDC FRAMES",
+   "End Date": "2027-11-30",
+   "Last Modified Date": "2026-11-19 11:28:20",
+   "NAICS": {
+    "code": "541990",
+    "description": "ALL OTHER PROFESSIONAL, SCIENTIFIC, AND TECHNICAL SERVICES"
+   },
+   "PSC": {
+    "code": "R499",
+    "description": "SUPPORT- PROFESSIONAL: OTHER"
+   },
+   "Recipient Name": "THE MITRE CORPORATION",
+   "Start Date": "2025-12-03",
+   "Total Outlays": 768330.35,
+   "agency_slug": "department-of-commerce",
+   "awarding_agency_id": 183,
+   "generated_internal_id": "CONT_AWD_13ADDC26F0002_1323_1331L523D13OS0003_1301",
+   "internal_id": 109734889
+  },
+  {
+   "Award Amount": 3982420.17,
+   "Award ID": "1333LB24F00000001",
+   "Awarding Agency": "Department of Commerce",
+   "Awarding Sub Agency": "U.S. Census Bureau",
+   "Contract Award Type": "BPA CALL",
+   "Description": "TOOLS APPLICATION/ADMINISTRATION SUPPORT SERVICES CALL ORDER 0003.",
+   "End Date": "2025-04-30",
+   "Last Modified Date": "2026-11-04 13:30:30",
+   "NAICS": {
+    "code": "541511",
+    "description": "CUSTOM COMPUTER PROGRAMMING SERVICES"
+   },
+   "PSC": {
+    "code": "R799",
+    "description": "SUPPORT- MANAGEMENT: OTHER"
+   },
+   "Recipient Name": "CATHEXIS, LLC",
+   "Start Date": "2023-10-30",
+   "Total Outlays": 1199463.24,
+   "agency_slug": "department-of-commerce",
+   "awarding_agency_id": 183,
+   "generated_internal_id": "CONT_AWD_1333LB24F00000001_1323_1333LB21A00000005_1323",
+   "internal_id": 109670260
+  },
+  {
+   "Award Amount": 3929430.5,
+   "Award ID": "1333LB23C00000018",
+   "Awarding Agency": "Department of Commerce",
+   "Awarding Sub Agency": "U.S. Census Bureau",
+   "Contract Award Type": "DEFINITIVE CONTRACT",
+   "Description": "ENGINEER SERVICES",
+   "End Date": "2025-02-13",
+   "Last Modified Date": "2026-11-17 14:20:36",
+   "NAICS": {
+    "code": "541512",
+    "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+   },
+   "PSC": {
+    "code": "R799",
+    "description": "SUPPORT- MANAGEMENT: OTHER"
+   },
+   "Recipient Name": "ORUS GROUP HOLDINGS COMPANY LLC",
+   "Start Date": "2023-09-14",
+   "Total Outlays": 283120.0,
+   "agency_slug": "department-of-commerce",
+   "awarding_agency_id": 183,
+   "generated_internal_id": "CONT_AWD_1333LB23C00000018_1323_-NONE-_-NONE-",
+   "internal_id": 109670111
+  },
+  {
+   "Award Amount": 3654747.44,
+   "Award ID": "13PDRD25C00000019",
+   "Awarding Agency": "Department of Commerce",
+   "Awarding Sub Agency": "U.S. Census Bureau",
+   "Contract Award Type": "DEFINITIVE CONTRACT",
+   "Description": "CONTRACT AWARD FOR 2026 CENSUS TEST - DECENNIAL OPERATIONS SUPPORT CENTER SERVICES.",
+   "End Date": "2026-10-31",
+   "Last Modified Date": "2026-11-19 08:08:18",
+   "NAICS": {
+    "code": "541512",
+    "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+   },
+   "PSC": {
+    "code": "R799",
+    "description": "SUPPORT- MANAGEMENT: OTHER"
+   },
+   "Recipient Name": "AET FEDERAL INC.",
+   "Start Date": "2025-07-29",
+   "Total Outlays": 2469021.63,
+   "agency_slug": "department-of-commerce",
+   "awarding_agency_id": 183,
+   "generated_internal_id": "CONT_AWD_13PDRD25C00000019_1323_-NONE-_-NONE-",
+   "internal_id": 109751734
+  },
+  {
+   "Award Amount": 3436235.54,
+   "Award ID": "1333LB22C00000001",
+   "Awarding Agency": "Department of Commerce",
+   "Awarding Sub Agency": "U.S. Census Bureau",
+   "Contract Award Type": "DEFINITIVE CONTRACT",
+   "Description": "SECURITY SYSTEM REPAIR AND MAINTENANCE CONTRACT.",
+   "End Date": "2027-05-16",
+   "Last Modified Date": "2026-11-17 07:10:34",
+   "NAICS": {
+    "code": "561621",
+    "description": "SECURITY SYSTEMS SERVICES (EXCEPT LOCKSMITHS)"
+   },
+   "PSC": {
+    "code": "Z1JZ",
+    "description": "MAINTENANCE OF MISCELLANEOUS BUILDINGS"
+   },
+   "Recipient Name": "COMMUNICATIONS RESOURCE INC",
+   "Start Date": "2021-11-16",
+   "Total Outlays": 2654471.17,
+   "agency_slug": "department-of-commerce",
+   "awarding_agency_id": 183,
+   "generated_internal_id": "CONT_AWD_1333LB22C00000001_1323_-NONE-_-NONE-",
+   "internal_id": 109669984
+  },
+  {
+   "Award Amount": 3383539.5,
+   "Award ID": "1333LB22C00000020",
+   "Awarding Agency": "Department of Commerce",
+   "Awarding Sub Agency": "U.S. Census Bureau",
+   "Contract Award Type": "DEFINITIVE CONTRACT",
+   "Description": "CONTRACT AWARD FOR DATA INTEGRITY SUPPORT SERVICES",
+   "End Date": "2028-03-15",
+   "Last Modified Date": "2026-12-01 09:44:23",
+   "NAICS": {
+    "code": "541512",
+    "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+   },
+   "PSC": {
+    "code": "DF10",
+    "description": "IT AND TELECOM - IT MANAGEMENT AS A SERVICE"
+   },
+   "Recipient Name": "THE BRITE GROUP, INC",
+   "Start Date": "2022-09-15",
+   "Total Outlays": 757366.85,
+   "agency_slug": "department-of-commerce",
+   "awarding_agency_id": 183,
+   "generated_internal_id": "CONT_AWD_1333LB22C00000020_1323_-NONE-_-NONE-",
+   "internal_id": 109669995
+  },
+  {
+   "Award Amount": 3323112.4,
+   "Award ID": "13ADDC26F0004",
+   "Awarding Agency": "Department of Commerce",
+   "Awarding Sub Agency": "U.S. Census Bureau",
+   "Contract Award Type": "BPA CALL",
+   "Description": "THIS BPA ESTABLISHES A MARKETPLACE FOR THE USCB TO OBTAIN ON-DEMAND ACCESS TO CLOUD NATIVE TECHNOLOGIES AND SERVICES.",
+   "End Date": "2027-05-21",
+   "Last Modified Date": "2026-10-22 05:58:16",
+   "NAICS": {
+    "code": "541519",
+    "description": "OTHER COMPUTER RELATED SERVICES"
+   },
+   "PSC": {
+    "code": "R799",
+    "description": "SUPPORT- MANAGEMENT: OTHER"
+   },
+   "Recipient Name": "FOUR POINTS TECHNOLOGY, L.L.C.",
+   "Start Date": "2026-05-22",
+   "Total Outlays": 0.0,
+   "agency_slug": "department-of-commerce",
+   "awarding_agency_id": 183,
+   "generated_internal_id": "CONT_AWD_13ADDC26F0004_1323_1333LB24A00000001_1323",
+   "internal_id": 109734891
+  },
+  {
+   "Award Amount": 2255582.67,
+   "Award ID": "1333LB23F00000192",
+   "Awarding Agency": "Department of Commerce",
+   "Awarding Sub Agency": "U.S. Census Bureau",
+   "Contract Award Type": "BPA CALL",
+   "Description": "ECM",
+   "End Date": "2028-03-08",
+   "Last Modified Date": "2026-11-05 15:51:28",
+   "NAICS": {
+    "code": "541511",
+    "description": "CUSTOM COMPUTER PROGRAMMING SERVICES"
+   },
+   "PSC": {
+    "code": "R799",
+    "description": "SUPPORT- MANAGEMENT: OTHER"
+   },
+   "Recipient Name": "PARADYME SOLUTIONS, LLC",
+   "Start Date": "2023-09-09",
+   "Total Outlays": 1596846.03,
+   "agency_slug": "department-of-commerce",
+   "awarding_agency_id": 183,
+   "generated_internal_id": "CONT_AWD_1333LB23F00000192_1323_1333LB21A00000006_1323",
+   "internal_id": 109670195
+  },
+  {
+   "Award Amount": 2167435.0,
+   "Award ID": "13TECH26F0049",
+   "Awarding Agency": "Department of Commerce",
+   "Awarding Sub Agency": "U.S. Census Bureau",
+   "Contract Award Type": "BPA CALL",
+   "Description": "ETESTING CALL ORDER 0015 DICE",
+   "End Date": "2027-07-31",
+   "Last Modified Date": "2026-11-18 10:12:36",
+   "NAICS": {
+    "code": "541511",
+    "description": "CUSTOM COMPUTER PROGRAMMING SERVICES"
+   },
+   "PSC": {
+    "code": "R799",
+    "description": "SUPPORT- MANAGEMENT: OTHER"
+   },
+   "Recipient Name": "VIDOORI, INC.",
+   "Start Date": "2026-08-01",
+   "Total Outlays": 0.0,
+   "agency_slug": "department-of-commerce",
+   "awarding_agency_id": 183,
+   "generated_internal_id": "CONT_AWD_13TECH26F0049_1323_1333LB22A00000002_1323",
+   "internal_id": 109756936
+  },
+  {
+   "Award Amount": 2161348.44,
+   "Award ID": "13PDRD25F00000068",
+   "Awarding Agency": "Department of Commerce",
+   "Awarding Sub Agency": "U.S. Census Bureau",
+   "Contract Award Type": "BPA CALL",
+   "Description": "ON-PREMISE AND CLOUD INFRASTRUCTURE SUPPORT SERVICES CALL ORDER 0003 FOR DATA INGEST AND COLLECTION FOR THE ENTERPRISE(DICE) DATE OF AWARD THROUGH 05/31/2026",
+   "End Date": "2026-05-31",
+   "Last Modified Date": "2026-12-03 15:58:37",
+   "NAICS": {
+    "code": "541511",
+    "description": "CUSTOM COMPUTER PROGRAMMING SERVICES"
+   },
+   "PSC": {
+    "code": "R799",
+    "description": "SUPPORT- MANAGEMENT: OTHER"
+   },
+   "Recipient Name": "IGNITEACTION LLC",
+   "Start Date": "2025-05-30",
+   "Total Outlays": 1713326.93,
+   "agency_slug": "department-of-commerce",
+   "awarding_agency_id": 183,
+   "generated_internal_id": "CONT_AWD_13PDRD25F00000068_1323_1333LB25A00000002_1323",
+   "internal_id": 109751746
+  },
+  {
+   "Award Amount": 1709091.06,
+   "Award ID": "1333LB20F00000470",
+   "Awarding Agency": "Department of Commerce",
+   "Awarding Sub Agency": "U.S. Census Bureau",
+   "Contract Award Type": "DELIVERY ORDER",
+   "Description": "AWARD OF 2022 ECONOMIC CENSUS COMMUNICATIONS CAMPAIGN SUPPORT SERVICES.",
+   "End Date": "2025-09-29",
+   "Last Modified Date": "2026-11-20 11:02:22",
+   "NAICS": {
+    "code": "541910",
+    "description": "MARKETING RESEARCH AND PUBLIC OPINION POLLING"
+   },
+   "PSC": {
+    "code": "R408",
+    "description": "SUPPORT- PROFESSIONAL: PROGRAM MANAGEMENT/SUPPORT"
+   },
+   "Recipient Name": "GRAFIK MARKETING COMMUNICATIONS, LTD",
+   "Start Date": "2020-09-21",
+   "Total Outlays": 0.0,
+   "agency_slug": "department-of-commerce",
+   "awarding_agency_id": 183,
+   "generated_internal_id": "CONT_AWD_1333LB20F00000470_1323_GS23F0229N_4730",
+   "internal_id": 109669755
+  },
+  {
+   "Award Amount": 1604817.5,
+   "Award ID": "1333LB24F00000223",
+   "Awarding Agency": "Department of Commerce",
+   "Awarding Sub Agency": "U.S. Census Bureau",
+   "Contract Award Type": "DELIVERY ORDER",
+   "Description": "DIGITAL INCENTIVE DELIVERY SERVICES",
+   "End Date": "2025-12-31",
+   "Last Modified Date": "2026-11-06 08:48:57",
+   "NAICS": {
+    "code": "541611",
+    "description": "ADMINISTRATIVE MANAGEMENT AND GENERAL MANAGEMENT CONSULTING SERVICES"
+   },
+   "PSC": {
+    "code": "R799",
+    "description": "SUPPORT- MANAGEMENT: OTHER"
+   },
+   "Recipient Name": "ATTADALE PARTNERS, LLC",
+   "Start Date": "2024-08-27",
+   "Total Outlays": 1119245.0,
+   "agency_slug": "department-of-commerce",
+   "awarding_agency_id": 183,
+   "generated_internal_id": "CONT_AWD_1333LB24F00000223_1323_1333LB24D00000003_1323",
+   "internal_id": 109670337
+  },
+  {
+   "Award Amount": 1558356.78,
+   "Award ID": "1333LB25F00000003",
+   "Awarding Agency": "Department of Commerce",
+   "Awarding Sub Agency": "U.S. Census Bureau",
+   "Contract Award Type": "DELIVERY ORDER",
+   "Description": "CEDSCI OPERATIONAL SUPPORT SERVICES AWARD. BASE PERIOD AWARD THROUGH 05/17/2025.",
+   "End Date": "2025-08-17",
+   "Last Modified Date": "2026-12-02 07:03:21",
+   "NAICS": {
+    "code": "541511",
+    "description": "CUSTOM COMPUTER PROGRAMMING SERVICES"
+   },
+   "PSC": {
+    "code": "R799",
+    "description": "SUPPORT- MANAGEMENT: OTHER"
+   },
+   "Recipient Name": "IGNITEACTION LLC",
+   "Start Date": "2024-11-08",
+   "Total Outlays": 0.0,
+   "agency_slug": "department-of-commerce",
+   "awarding_agency_id": 183,
+   "generated_internal_id": "CONT_AWD_1333LB25F00000003_1323_47QTCA21D008A_4732",
+   "internal_id": 109670375
+  },
+  {
+   "Award Amount": 1545046.19,
+   "Award ID": "1333LB24F00000185",
+   "Awarding Agency": "Department of Commerce",
+   "Awarding Sub Agency": "U.S. Census Bureau",
+   "Contract Award Type": "DELIVERY ORDER",
+   "Description": "DIGITAL MEDIA AND MARKETING SUPPORT.",
+   "End Date": "2025-03-05",
+   "Last Modified Date": "2026-11-24 10:31:15",
+   "NAICS": {
+    "code": "541810",
+    "description": "ADVERTISING AGENCIES"
+   },
+   "PSC": {
+    "code": "R699",
+    "description": "SUPPORT- ADMINISTRATIVE: OTHER"
+   },
+   "Recipient Name": "SENSIS INC.",
+   "Start Date": "2024-07-29",
+   "Total Outlays": 334672.28,
+   "agency_slug": "department-of-commerce",
+   "awarding_agency_id": 183,
+   "generated_internal_id": "CONT_AWD_1333LB24F00000185_1323_GS07F0615W_4730",
+   "internal_id": 109670322
+  },
+  {
+   "Award Amount": 1160551.26,
+   "Award ID": "1333LB23F00000168",
+   "Awarding Agency": "Department of Commerce",
+   "Awarding Sub Agency": "U.S. Census Bureau",
+   "Contract Award Type": "DELIVERY ORDER",
+   "Description": "JAGUAR MAINTENANCE FOR ACQUISCONNECT FRAMEWORK",
+   "End Date": "2028-07-31",
+   "Last Modified Date": "2026-11-06 14:16:15",
+   "NAICS": {
+    "code": "541511",
+    "description": "CUSTOM COMPUTER PROGRAMMING SERVICES"
+   },
+   "PSC": {
+    "code": "DD01",
+    "description": "IT AND TELECOM - SERVICE DELIVERY SUPPORT SERVICES: ITSM, OPERATIONS CENTER, PROJECT/PM (LABOR)"
+   },
+   "Recipient Name": "REVOLUTIONAL, LLC",
+   "Start Date": "2023-08-01",
+   "Total Outlays": 581238.78,
+   "agency_slug": "department-of-commerce",
+   "awarding_agency_id": 183,
+   "generated_internal_id": "CONT_AWD_1333LB23F00000168_1323_GS35F0607W_4730",
+   "internal_id": 109670186
+  },
+  {
+   "Award Amount": 1060362.68,
+   "Award ID": "1333LB22F00000212",
+   "Awarding Agency": "Department of Commerce",
+   "Awarding Sub Agency": "U.S. Census Bureau",
+   "Contract Award Type": "DELIVERY ORDER",
+   "Description": "THIS TASK ORDER IS A LIMITED SOURCES LOGICAL FOLLOW-ON TASK ORDER FOR THE GOVERNMENT TO OBTAIN OPERATIONS AND MAINTENANCE SUPPORT SERVICES, WITH OPTIONAL ENHANCEMENTS, FOR THE ELECTRONIC RECORDS MANAGEMENT SYSTEM, RECORDS MANAGEMENT BRANCH (RMB).",
+   "End Date": "2025-09-27",
+   "Last Modified Date": "2026-11-13 13:30:15",
+   "NAICS": {
+    "code": "541511",
+    "description": "CUSTOM COMPUTER PROGRAMMING SERVICES"
+   },
+   "PSC": {
+    "code": "DA10",
+    "description": "IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SOFTWARE AS A SERVICE"
+   },
+   "Recipient Name": "EPIK SOLUTIONS.",
+   "Start Date": "2022-09-30",
+   "Total Outlays": 557592.68,
+   "agency_slug": "department-of-commerce",
+   "awarding_agency_id": 183,
+   "generated_internal_id": "CONT_AWD_1333LB22F00000212_1323_47QTCA19D00K3_4732",
+   "internal_id": 109670081
+  },
+  {
+   "Award Amount": 698907.93,
+   "Award ID": "1333LB24F00000259",
+   "Awarding Agency": "Department of Commerce",
+   "Awarding Sub Agency": "U.S. Census Bureau",
+   "Contract Award Type": "BPA CALL",
+   "Description": "STAKEHOLDER AND DATA USER ENGAGEMENT AND COMMUNICATION FOR THE AMERICAN COMMUNITY SURVEY (ACS) AND DECENNIAL CENSUS PROGRAM SERVICES.",
+   "End Date": "2025-09-29",
+   "Last Modified Date": "2026-12-03 07:22:50",
+   "NAICS": {
+    "code": "541611",
+    "description": "ADMINISTRATIVE MANAGEMENT AND GENERAL MANAGEMENT CONSULTING SERVICES"
+   },
+   "PSC": {
+    "code": "DC10",
+    "description": "IT AND TELECOM - DATA CENTER AS A SERVICE"
+   },
+   "Recipient Name": "POPULATION REFERENCE BUREAU, INC.",
+   "Start Date": "2024-09-30",
+   "Total Outlays": 50858.37,
+   "agency_slug": "department-of-commerce",
+   "awarding_agency_id": 183,
+   "generated_internal_id": "CONT_AWD_1333LB24F00000259_1323_1333LB21A00000003_1323",
+   "internal_id": 109670356
+  },
+  {
+   "Award Amount": 694813.5,
+   "Award ID": "1333LB24F00000146",
+   "Awarding Agency": "Department of Commerce",
+   "Awarding Sub Agency": "U.S. Census Bureau",
+   "Contract Award Type": "DELIVERY ORDER",
+   "Description": "ARTIFICIAL INTELLIGENCE AND MACHINE LEARNING SUPPORT SERVICES",
+   "End Date": "2027-01-02",
+   "Last Modified Date": "2026-11-17 10:54:29",
+   "NAICS": {
+    "code": "541511",
+    "description": "CUSTOM COMPUTER PROGRAMMING SERVICES"
+   },
+   "PSC": {
+    "code": "R799",
+    "description": "SUPPORT- MANAGEMENT: OTHER"
+   },
+   "Recipient Name": "XCELLIGEN INC.",
+   "Start Date": "2024-07-03",
+   "Total Outlays": 25002.0,
+   "agency_slug": "department-of-commerce",
+   "awarding_agency_id": 183,
+   "generated_internal_id": "CONT_AWD_1333LB24F00000146_1323_47QTCA23D00C1_4732",
+   "internal_id": 109670313
+  },
+  {
+   "Award Amount": 243071.24,
+   "Award ID": "1333LB21F00000302",
+   "Awarding Agency": "Department of Commerce",
+   "Awarding Sub Agency": "U.S. Census Bureau",
+   "Contract Award Type": "BPA CALL",
+   "Description": "CALL ORDER 1333LB21F00000302 (FORMERLY CO-0001) TOOLS CENTER OF EXCELLENCE",
+   "End Date": "2027-10-30",
+   "Last Modified Date": "2026-11-18 15:54:44",
+   "NAICS": {
+    "code": "541511",
+    "description": "CUSTOM COMPUTER PROGRAMMING SERVICES"
+   },
+   "PSC": {
+    "code": "R799",
+    "description": "SUPPORT- MANAGEMENT: OTHER"
+   },
+   "Recipient Name": "CATHEXIS, LLC",
+   "Start Date": "2021-09-23",
+   "Total Outlays": 93913.86,
+   "agency_slug": "department-of-commerce",
+   "awarding_agency_id": 183,
+   "generated_internal_id": "CONT_AWD_1333LB21F00000302_1323_1333LB21A00000005_1323",
+   "internal_id": 109669937
+  },
+  {
+   "Award Amount": 97829.71,
+   "Award ID": "13ADEP26F0011",
+   "Awarding Agency": "Department of Commerce",
+   "Awarding Sub Agency": "U.S. Census Bureau",
+   "Contract Award Type": "DELIVERY ORDER",
+   "Description": "THE CONTRACTOR SHALL UTILIZE THE GOVERNMENT-IDENTIFIED MIGRATION TOOL, QMIGRATOR, TO SUPPORT THE MIGRATION OF LEGACY DATABASES, INCLUDING ORACLE, DB2, AND SQL SERVER, TO OPEN-SOURCE PLATFORMS SUCH AS POSTGRESQL AND MYSQL HOSTED IN AMAZON WEB SERVICES",
+   "End Date": "2027-01-15",
+   "Last Modified Date": "2026-10-30 08:25:58",
+   "NAICS": {
+    "code": "541519",
+    "description": "OTHER COMPUTER RELATED SERVICES"
+   },
+   "PSC": {
+    "code": "R499",
+    "description": "SUPPORT- PROFESSIONAL: OTHER"
+   },
+   "Recipient Name": "LITHE SOLUTIONS INC.",
+   "Start Date": "2026-08-01",
+   "Total Outlays": 0.0,
+   "agency_slug": "department-of-commerce",
+   "awarding_agency_id": 183,
+   "generated_internal_id": "CONT_AWD_13ADEP26F0011_1323_47QTCA25D003A_4732",
+   "internal_id": 109734947
+  },
+  {
+   "Award Amount": 37111.09,
+   "Award ID": "13ADRM26F0004",
+   "Awarding Agency": "Department of Commerce",
+   "Awarding Sub Agency": "U.S. Census Bureau",
+   "Contract Award Type": "DELIVERY ORDER",
+   "Description": "PURCHASE OF TERMINAL LICENSES, WHICH ARE ESSENTIAL FOR SECURE USER ACCESS AND DAY-TO-DAY OPERATION WITHIN THE IRE. IT PACT 26-176 DBIT:",
+   "End Date": "2027-02-28",
+   "Last Modified Date": "2026-11-04 16:17:05",
+   "NAICS": {
+    "code": "541519",
+    "description": "OTHER COMPUTER RELATED SERVICES"
+   },
+   "PSC": {
+    "code": "DA10",
+    "description": "IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SOFTWARE AS A SERVICE"
+   },
+   "Recipient Name": "SOFTWARE INFORMATION RESOURCE CORP.",
+   "Start Date": "2026-04-15",
+   "Total Outlays": 37111.09,
+   "agency_slug": "department-of-commerce",
+   "awarding_agency_id": 183,
+   "generated_internal_id": "CONT_AWD_13ADRM26F0004_1323_NNG15SD74B_8000",
+   "internal_id": 109735027
+  },
+  {
+   "Award Amount": 2803.6,
+   "Award ID": "1333LB23P00000085",
+   "Awarding Agency": "Department of Commerce",
+   "Awarding Sub Agency": "U.S. Census Bureau",
+   "Contract Award Type": "PURCHASE ORDER",
+   "Description": "GENERALIZED INSTRUMENT DESIGN SYSTEM (GIDS) MAINTENANCE SUPPORT",
+   "End Date": "2025-09-27",
+   "Last Modified Date": "2026-10-21 12:24:49",
+   "NAICS": {
+    "code": "541511",
+    "description": "CUSTOM COMPUTER PROGRAMMING SERVICES"
+   },
+   "PSC": {
+    "code": "DD01",
+    "description": "IT AND TELECOM - SERVICE DELIVERY SUPPORT SERVICES: ITSM, OPERATIONS CENTER, PROJECT/PM (LABOR)"
+   },
+   "Recipient Name": "WESTAT, INC.",
+   "Start Date": "2023-09-28",
+   "Total Outlays": 174.0,
+   "agency_slug": "department-of-commerce",
+   "awarding_agency_id": 183,
+   "generated_internal_id": "CONT_AWD_1333LB23P00000085_1323_-NONE-_-NONE-",
+   "internal_id": 109670244
+  }
+ ],
+ "content_hash": "db0c1f798479379ea24aa942be2214cfeace2dc124d7021024e56a5b2e2bb7f5",
+ "fetched": "2026-12-07",
+ "fiscal_year": 2027,
+ "tas_codes": [
+  {
+   "aid": "013",
+   "main": "0450"
+  },
+  {
+   "aid": "013",
+   "main": "0401"
+  }
+ ],
+ "window": [
+  "2026-10-01",
+  "2027-09-30"
+ ]
+}
