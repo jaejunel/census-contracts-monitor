@@ -6,6 +6,26 @@ and Programs), newest first. Awards flagged **[DATA]** matched the
 data-acquisition classifier -- see README for what that does and does
 not mean.
 
+## 2026-12-28
+
+Fiscal year FY2026: 246 → 247 awards.
+
+**1 added, 0 removed, 0 modified.**
+
+### Other awards added (1)
+
+- INTERMS, LLC — CONTRACT AWARD FOR ACSO MAS SUPPORT SERVICES ($1,526,069)
+
+## 2026-12-28
+
+Fiscal year FY2027: 47 → 48 awards.
+
+**1 added, 0 removed, 0 modified.**
+
+### Other awards added (1)
+
+- INTERMS, LLC — CONTRACT AWARD FOR ACSO MAS SUPPORT SERVICES ($1,526,069)
+
 ## 2026-12-21
 
 Fiscal year FY2026: 245 → 246 awards.
